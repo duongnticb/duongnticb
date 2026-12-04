@@ -49,6 +49,12 @@
 | 🛍️ **Seller Center** | Cổng cho người bán: sản phẩm, tồn kho theo thời điểm, báo cáo, xuất dữ liệu |
 | 📱 **App PDA** | App quét mã cho nhân viên kho, in tem qua Bluetooth, làm việc nhanh trên máy cầm tay |
 
+## 💬 Trích dẫn hôm nay
+
+<p align="center">
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Trích dẫn lập trình ngẫu nhiên" />
+</p>
+
 ## 🤝 Liên hệ
 
 <p>
