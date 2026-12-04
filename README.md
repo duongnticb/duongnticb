@@ -19,6 +19,13 @@
 - 🧩 Viết cả backend (C#/.NET, microservice), web quản trị (React + TypeScript) và app máy quét PDA cho nhân viên kho (React Native).
 - 🌱 Đang tìm hiểu thêm: tối ưu lộ trình lấy hàng trong kho, xử lý dữ liệu tồn kho khối lượng lớn, và dùng AI trong quy trình phát triển phần mềm.
 
+## 🧭 Cách mình làm việc
+
+- ✅ **Chạy thật mới tính là xong**: build xanh hay unit test qua chưa đủ, phải chạy trọn luồng trên môi trường thật.
+- 🔀 **Mỗi việc một PR**: PR nhỏ, dễ review, dễ rollback.
+- 🗣️ **Viết cho người dùng hiểu**: nhãn và thông báo trên màn hình dùng từ thông thường, không dùng từ chuyên môn khó hiểu.
+- 🤖 **Làm việc cùng AI**: dùng AI để đọc code, viết test và rà soát, còn quyết định cuối cùng vẫn do người.
+
 ## 🛠️ Công nghệ
 
 <p align="center">
